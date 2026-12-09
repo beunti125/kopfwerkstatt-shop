@@ -118,7 +118,7 @@ def main():
     (OUT / "index.html").write_text(seite("Vorlagen und Spiele", idx, "Excel-Vorlagen und Rätselspiele zum Sofort-Download"), encoding="utf-8")
     f = CFG["impressum"]
     imp = f"""<h1>Impressum</h1><p>Angaben gemäß § 5 DDG</p><p>{html.escape(f['name'])}<br>{html.escape(f['strasse'])}<br>{html.escape(f['ort'])}</p>
-<p>E-Mail: {html.escape(f['email'])}</p><p>Verantwortlich für den Inhalt: {html.escape(f['name'])}, Anschrift wie oben.</p>
+<p>Telefon: {html.escape(f['telefon'])}<br>E-Mail: {html.escape(f['email'])}</p><p>Verantwortlich für den Inhalt: {html.escape(f['name'])}, Anschrift wie oben.</p>
 <p>Die Produkte werden über Digistore24 GmbH als Wiederverkäufer verkauft. Vertragspartner beim Kauf ist Digistore24.</p>
 <p>Plattform der EU zur Online-Streitbeilegung: Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>"""
     (OUT / "impressum.html").write_text(seite("Impressum", imp), encoding="utf-8")
