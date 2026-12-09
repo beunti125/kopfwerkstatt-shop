@@ -1,0 +1,12 @@
+{
+  "hoster": "GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. St., San Francisco, USA",
+  "impressum": {"name": "Yunus Kilavuz", "strasse": "Aachener Str. 42", "ort": "10713 Berlin", "email": "yunuskilavuz129@gmail.com"},
+  "produkte": [
+    {"slug": "vollmachtsbuch", "etsy_id": "4623000561", "preis": "29,90 €", "titel": "Vollmachtsbuch – Kassenbuch für Vorsorgevollmacht und Betreuung", "kurz": "Excel-Kassenbuch mit fertigen Berichten fürs Betreuungsgericht, Sozialamt und die Erben. Für Excel, Google Tabellen und LibreOffice.", "kauflink": ""},
+    {"slug": "finanz-paket", "etsy_id": "4622459224", "preis": "13,90 €", "titel": "Finanz-Paket Haushalt – 4 Excel-Vorlagen", "kurz": "ETF-Sparplan und Vermögen, Abo-Manager, Autokosten-Rechner und Tilgungsplan in einem Paket.", "kauflink": ""},
+    {"slug": "vermieter-paket", "etsy_id": "4622458478", "preis": "13,90 €", "titel": "Vermieter-Paket – 4 Excel-Vorlagen für private Vermieter", "kurz": "Nebenkostenabrechnung, Vermieter-Dashboard, Tilgungsplan und Vermögensübersicht in einem Paket.", "kauflink": ""},
+    {"slug": "euer-kleinunternehmer", "etsy_id": "4621776997", "preis": "13,90 €", "titel": "EÜR-Vorlage für Kleinunternehmer – Excel und Google Sheets", "kurz": "Einnahmen und Ausgaben eintragen, die Vorlage rechnet Gewinn, Abschreibung und die Werte für die Anlage EÜR.", "kauflink": ""},
+    {"slug": "umzug-paket", "etsy_id": "4622451995", "preis": "9,90 €", "titel": "Umzugs-Paket – 3 Excel-Vorlagen", "kurz": "Umzugsplaner, Hausrat-Inventarliste und Abo-Manager für einen entspannten Umzug.", "kauflink": ""},
+    {"slug": "silvester-krimidinner", "etsy_id": "4628929834", "preis": "14,90 €", "titel": "Krimidinner Silvester „Der letzte Glockenschlag“ – für 6 bis 20 Gäste", "kurz": "Mord vor Mitternacht im Grandhotel 1926: Krimidinner zum Ausdrucken, Auflösung kurz vor dem Jahreswechsel.", "kauflink": ""}
+  ]
+}
