@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta name="robots" content="noindex"></head><body><p id="s">…</p><script>
+(async()=>{const out=[];for(const n of ['01','02','03','04','05']){const r=await fetch(n+'.jpg',{cache:'no-store'});out.push({name:'leseband_'+n+'.jpg',buf:await r.arrayBuffer()});}
+if(window.opener){window.opener.postMessage({kw:'kw-bilder',files:out},'https://www.instagram.com');document.getElementById('s').textContent='gesendet '+out.length}else{document.getElementById('s').textContent='kein opener'}})();
+</script></body></html>
