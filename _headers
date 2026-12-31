@@ -1,2 +1,4 @@
 /pins/*
   Access-Control-Allow-Origin: *
+/unterricht/abo/*
+  X-Robots-Tag: noindex
